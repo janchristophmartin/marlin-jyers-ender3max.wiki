@@ -36,8 +36,11 @@ Source: https://www.amazon.de/gp/product/B08RYD1HK2
 * Re-attach all four screws. The longest one goes into the rearmost hole on the bottom side
 * You can use the bed levelling sensor after installing the new firmware
 
-# Other Modifications
+# Other Modifications (optional)
 
 * Silicone bed levelling columns instead of springs
 * Aluminium bed level nuts
 * Z-axis supporting rods
+
+
+Next step: [Building and Installing the Firmware](https://github.com/janchristophmartin/marlin-jyers-ender3max/wiki/Building-and-Installing-the-Firmware)
