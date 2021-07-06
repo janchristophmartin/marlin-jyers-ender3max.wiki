@@ -2,7 +2,7 @@
 
 # Ender-3 V2 "DWIN LCD"
 
-Replaced the original 1990's style 12864 LCD display with DWIN 4.3" LCD from the Ender-3 V2
+Replaced the original old-fashioned 12864 LCD display with DWIN 4.3" LCD from the Ender-3 V2
 
 Source: https://www.amazon.de/gp/product/B091D1MPCR
 
