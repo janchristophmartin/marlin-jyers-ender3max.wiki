@@ -17,6 +17,6 @@ Ideally compile your own version after careful review of all configuration setti
 
 [Prerequisites and Hardware Modifications](https://github.com/janchristophmartin/marlin-jyers-ender3max/wiki/Prerequisites-and-Hardware-Modifications)
 
-Building and Installing the Firmware
+[Building and Installing the Firmware](https://github.com/janchristophmartin/marlin-jyers-ender3max/wiki/Building-and-Installing-the-Firmware)
 
 Setup and Calibration
