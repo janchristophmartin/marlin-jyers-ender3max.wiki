@@ -1,20 +1,26 @@
 ## NOTE: Always disconnect your printer from the mains power supply first
 
-# Ender-3 V2 "DWIN LCD"
+# Prerequisites
 
-Replaced the original old-fashioned 12864 LCD display with DWIN 4.3" LCD from the Ender-3 V2
+This firmware is configured to be used with a modified Creality Ender-3 Max 3D printer.
+* Stock 32-bit silent mainboard V4.2.2 - The aftermarket V4.2.7 mainboard requires configuration changes.<br>
+Please verify that your printer has the correct mainboard installed as described in the BLTouch installation below.
+* Ender-3 V2 4.3" DWIN LCD instead of original 12864 LCD
+* BLTouch Sensor installed for automatic bed levelling
 
+# Ender-3 V2 4.3" DWIN LCD
+
+Replaced the original old-fashioned 12864 LCD display with 4.3" DWIN LCD from the Ender-3 V2<br>
 Source: https://www.amazon.de/gp/product/B091D1MPCR
 
 * Unplug the ribbon cable on the backside of the old 12864 LCD
 * Remove the two screws into the 4040 base profile on the front side of the metal holding bracket
 * Attach the new LCD mounting bracket to side of the same 4040 base profile
-* Connect the existing ribbon cable to the DWIN Display and slide it to the mounting bracket
+* Connect the existing ribbon cable to the DWIN LCD and slide it to the mounting bracket
 
 # BLTouch Automatic Bed Leveling
 
-Added an original BLTouch Bed Levelling Sensor
-
+Added an original BLTouch Bed Levelling Sensor<br>
 Installation goes easiest with a kit from Creality which includes a suitable metal bracked and the right cable
 
 Source: https://www.amazon.de/gp/product/B08RYD1HK2
@@ -30,7 +36,7 @@ Source: https://www.amazon.de/gp/product/B08RYD1HK2
 * Re-attach all four screws. The longest one goes into the rearmost hole on the bottom side
 * You can use the bed levelling sensor after installing the new firmware
 
-# Minor Modifications
+# Other Modifications
 
 * Silicone bed levelling columns instead of springs
 * Aluminium bed level nuts
