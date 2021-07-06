@@ -1,7 +1,9 @@
-General Idea
 
-Hardware MOD
 
-Firmware
 
-...
+
+Prerequisites and Hardware Modifications
+
+Building and Installing the Firmware
+
+Setup and Calibration
