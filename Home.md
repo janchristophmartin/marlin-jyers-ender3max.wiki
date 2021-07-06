@@ -1,14 +1,22 @@
-Welcome to the marlin-jyers-ender3max wiki!
+# Marlin JyersUI for modified Ender-3 Max 3D printer
 
-Marlin JyersUI for Ender-3 Max
+**This documentation shows how to use the JyersUI branch of Marlin on a modified Ender-3 Max printer**
 
-General Idea
-- E3 Max very similar to Ender 3 V2 regarding general setup
-- Quite Powerful, but old fashioned user interface with Ender 3 Style UI
-- Somehow liked the DWIN LCD on my ender 3 V2, especially after it became more powerful with JyersUI Jyers Extensible UD
+**Please consider this project as purely experimental and not tested for production use.<br>
+Ideally compile your own version after careful review of all configuration settings.**
 
-Printer Modifications
-- Add BLtouch - https://www.amazon.de/gp/product/B08RYD1HK2 -- Bracket and Cable for 
+# Personal Rationale
 
-Firmware Configuration
+* Curiosity in learning to configure and build my own
+* Liked the modern design of the Ender-3 V2 4.3" DWIN Display more than the old-fashioned 12864 LCD on my Ender-3 Max
+* Learned that JyersUI greatly extends the possibilities of my Ender-3 V2
+* Understood that the Ender-3 Max ist built quite similar to the Ender-3 V2
+* Found out that the Ender-3 V2 4.3" DWIN Display can be bought easily as a spare part
 
+# INSTRUCTIONS
+
+Prerequisites and Hardware Modifications
+
+Building and Installing the Firmware
+
+Setup and Calibration
